@@ -38,7 +38,7 @@
 	    "format-icons": ["󰕿", "󰖀", "󰕾"],
 		
 	    "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
-	    "on-click-right": "pavucontrol"
+	    "on-click-right": "control -V"
 	},
     "network": {
         "format-wifi": "  {essid}",
@@ -47,7 +47,7 @@
         "tooltip-format-disconnected": "Error",
         "tooltip-format-wifi": "{essid} ({signalStrength}%) ",
         "tooltip-format-ethernet": "{ifname} 🖧 ",
-        "on-click": "networkmanager_dmenu"
+        "on-click": "control -w"
     },
     "bluetooth": {
         "format-on": "󰂯",
@@ -74,12 +74,13 @@
         "format-alt": "{icon} {time}",
         "format-icons": [
             "󰁻",
-        "󰁼",
-        "󰁾",
-        "󰂀",
-        "󰂂",
-        "󰁹"
-        ]
+            "󰁼",
+            "󰁾",
+            "󰂀",
+            "󰂂",
+            "󰁹"
+        ],
+        "on-click-right": "control --power"
     },
     "tray": {
         "icon-size": 14,
@@ -102,7 +103,7 @@
 
     "custom/pacman": {
         "format": "󰫣",
-        "on-click": "rofi -modi drun -show drun",
+        "on-click": "vicinae toggle",
         "tooltip": false
     },
     "custom/notification": {

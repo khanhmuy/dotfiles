@@ -12,7 +12,7 @@ hl.bind(mainMod .. " + D", hl.dsp.window.pin())
 
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd("kitty"))
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
-hl.bind(mainMod .. " + space", hl.dsp.exec_cmd("rofi -modi drun -show drun"))
+hl.bind(mainMod .. " + space", hl.dsp.exec_cmd("vicinae toggle"))
 hl.bind(mainMod .. " + V", hl.dsp.exec_cmd("cliphist list | rofi -dmenu | cliphist decode | wl-copy"))
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("emote"))
 hl.bind("SHIFT + " .. mainMod .. " + C", hl.dsp.exec_cmd("hyprpicker"))
@@ -53,6 +53,7 @@ hl.bind("SHIFT + " .. mainMod .. " + right", hl.dsp.window.move({ workspace = 2,
 hl.bind("SHIFT + " .. mainMod .. " + up", hl.dsp.window.move({ workspace = 3, follow = false }))
 hl.bind("SHIFT + " .. mainMod .. " + down", hl.dsp.window.move({ workspace = 4, follow = false }))
 hl.bind(mainMod .. " + down", hl.dsp.window.move({ workspace = 5, follow = false }))
+hl.bind("SHIFT + " .. mainMod .. " + 6", hl.dsp.window.move({workspace = 6, follow = false}))
 
 hl.bind("CTRL + " .. mainMod .. " + 1", hl.dsp.workspace.move({workspace = 2, monitor = "current"}))
 hl.bind("CTRL + " .. mainMod .. " + 1", hl.dsp.workspace.move({workspace = 3, monitor = "current"}))

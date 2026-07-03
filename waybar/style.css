@@ -5,7 +5,7 @@
     font-family: "SFProDisplay Nerd Font";
 }
 window#waybar {
-	background:unset
+	background: rgba(30, 30, 46, 0.5)
 }
 .modules-left {
     padding: 5px;
@@ -27,7 +27,7 @@ window#waybar {
     background: transparent; 
 }
 tooltip {
-    background:@background;
+    background: @background;
     color: @color7;
 }
 #clock:hover, #custom-pacman:hover, #custom-notification:hover, #custom-power, #pulseaudio:hover, #bluetooth:hover,#network:hover,#battery:hover, #cpu:hover,#memory:hover,#temperature:hover{

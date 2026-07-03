@@ -1,2 +1,2 @@
 #!/bin/bash
-while true; do sleep 600; waypaper --random; done
+while true; do sleep 300; waypaper --random; done
