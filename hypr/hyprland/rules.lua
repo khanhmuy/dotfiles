@@ -15,6 +15,21 @@ hl.window_rule({
     pin = true,
 })
 
+hl.window_rule({
+    name = "fuck-zoom",
+    match = {
+        initial_title = "annotate_toolbar",
+    },
+    float = true,
+    size = {20, 20},
+})
+
+hl.window_rule({
+    match = { class = "dev.noctalia.Noctalia" },
+    float = true,
+    size = { 1080, 920 },
+})
+
 hl.layer_rule({
     name = "vicinae-blur",
     blur = true,
@@ -27,10 +42,11 @@ hl.layer_rule({
 hl.window_rule({
     name = "translucent-window",
     match = {
-        initial_class = "kitty|code-insiders|org.gnome.Nautilus|vesktop",
+        initial_class = "kitty|code-insiders|nemo|vesktop",
     },
     opacity = "0.95 override 0.9 override",
     border_size = 0,
+    tile = true,
 })
 
 hl.window_rule({
@@ -45,10 +61,11 @@ hl.window_rule({
 hl.window_rule({
     name = "games",
     match = {
-        initial_class = "steam_app_2325290|Minecraft*.*",
+        initial_class = "steam_app_2325290|Minecraft*.*|Ryujinx",
     },
     opacity = "1 override 1 override",
     tile = true,
+    idle_inhibit = "focus",
 })
 
 hl.workspace_rule({
